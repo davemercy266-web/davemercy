@@ -146,10 +146,12 @@
     /* SLIDER */
     .slide1 {
       background: linear-gradient(rgba(0, 25, 35, 0.4), rgba(9, 25, 35, 0.4)), url(/img/gym15.jpg);
+      height: 60vh;
     }
 
     .slide2 {
       background: linear-gradient(rgba(0, 25, 35, 0.4), rgba(9, 25, 35, 0.4)), url(/img/gym16.jpg);
+      height: 60vh;
     }
 
     /* OWL CAROUSEL */
@@ -244,6 +246,10 @@
       .service-box {
         margin-top: 80px;
         padding: 32px;
+      }
+
+      .top-nav{
+        visibility: visible ;
       }
     }
 
